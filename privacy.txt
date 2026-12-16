@@ -1,0 +1,131 @@
+QR GENERATOR - INFORMATIVA SULLA PRIVACY
+=======================================
+
+Ultimo aggiornamento: 16 dicembre 2026
+
+Sviluppatore: Cristian Gallo
+App: QR Generator (com.qrgenerator.qrcode)
+Contatto: [ilblogdicristiangallo@gmail.com]
+
+
+1. IN BREVE
+QR Generator non raccoglie, non invia e non condivide dati personali.
+L'app funziona interamente sul tuo dispositivo e non richiede un account.
+
+
+2. DATI RACCOLTI
+L'app non raccoglie dati personali, non usa strumenti di analisi o di
+tracciamento e non mostra pubblicità. Nessuna informazione viene inviata
+allo sviluppatore o a terze parti.
+
+
+3. DATI SALVATI SOLO SUL DISPOSITIVO
+Per farti ritrovare il tuo lavoro, l'app salva nella memoria del telefono:
+- l'ultimo codice QR su cui stavi lavorando (link, nome, etichetta, colori,
+  stile ed eventuale immagine scelta per il centro del QR);
+- la cronologia dei codici QR che hai salvato o condiviso;
+- la lingua scelta nelle impostazioni.
+Questi dati restano sul dispositivo e non vengono trasmessi. Puoi
+cancellare la cronologia dall'app (Cronologia > Svuota cronologia) oppure
+eliminare tutti i dati disinstallando l'app o cancellandone i dati dalle
+impostazioni di Android.
+
+
+4. PERMESSI E FUNZIONI DEL TELEFONO
+- Foto e immagini: solo quando scegli tu un'immagine da inserire al centro
+  del QR. L'immagine viene usata solo per creare il codice QR.
+- Salvataggio in Galleria e in una cartella: solo quando premi i pulsanti
+  di salvataggio. Su Android 10 e precedenti può essere richiesto il
+  permesso di accesso alla memoria per salvare l'immagine.
+- Condivisione: quando premi "Condividi", il file viene passato all'app
+  che scegli tu (es. WhatsApp, email). Da quel momento vale l'informativa
+  sulla privacy di quell'app.
+- Appunti: il pulsante "Incolla" legge gli appunti solo quando lo premi.
+
+
+5. CONTENUTO DEI CODICI QR
+I link e i testi che inserisci nei codici QR restano sul tuo dispositivo e
+nei file che crei. Lo sviluppatore non vi ha accesso. Per tutelare chi
+scansiona, l'app blocca i link accorciati e altri link potenzialmente
+ingannevoli.
+
+
+6. MINORI
+L'app non è rivolta in modo specifico ai minori e non raccoglie dati di
+alcun utente, compresi i minori.
+
+
+7. MODIFICHE
+Eventuali modifiche a questa informativa saranno pubblicate in questa
+pagina con la nuova data di aggiornamento.
+
+
+8. CONTATTI
+Per domande su questa informativa: [INSERISCI QUI LA TUA EMAIL]
+
+
+
+=======================================
+QR GENERATOR - PRIVACY POLICY
+=======================================
+
+Last updated: 16 December 2026
+
+Developer: Cristian Gallo
+App: QR Generator (com.qrgenerator.qrcode)
+Contact: [INSERT YOUR EMAIL HERE]
+
+
+1. SUMMARY
+QR Generator does not collect, send or share personal data.
+The app works entirely on your device and does not require an account.
+
+
+2. DATA COLLECTED
+The app does not collect personal data, does not use analytics or
+tracking tools and does not show ads. No information is sent to the
+developer or to third parties.
+
+
+3. DATA STORED ONLY ON THE DEVICE
+So you can pick up your work again, the app stores on your phone:
+- the last QR code you were working on (link, name, label, colours,
+  style and any image you chose for the centre of the QR);
+- the history of QR codes you saved or shared;
+- the language chosen in the settings.
+This data stays on the device and is never transmitted. You can clear the
+history in the app (History > Clear history) or delete all data by
+uninstalling the app or clearing its data in Android settings.
+
+
+4. PERMISSIONS AND PHONE FEATURES
+- Photos and images: only when you choose an image to place in the centre
+  of the QR. The image is used only to create the QR code.
+- Saving to Gallery and to a folder: only when you press the save buttons.
+  On Android 10 and earlier, storage permission may be requested to save
+  the image.
+- Sharing: when you press "Share", the file is passed to the app you
+  choose (e.g. WhatsApp, email). From then on, that app's privacy policy
+  applies.
+- Clipboard: the "Paste" button reads the clipboard only when you press it.
+
+
+5. QR CODE CONTENT
+The links and text you put into QR codes stay on your device and in the
+files you create. The developer has no access to them. To protect people
+who scan them, the app blocks shortened links and other potentially
+deceptive links.
+
+
+6. CHILDREN
+The app is not specifically directed at children and does not collect
+data from any user, including children.
+
+
+7. CHANGES
+Any changes to this policy will be published on this page with the new
+update date.
+
+
+8. CONTACT
+For questions about this policy: [ilblogdicristiangallo@gmail.com]
