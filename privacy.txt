@@ -24,7 +24,8 @@ Per farti ritrovare il tuo lavoro, l'app salva nella memoria del telefono:
 - l'ultimo codice QR su cui stavi lavorando (link, nome, etichetta, colori,
   stile ed eventuale immagine scelta per il centro del QR);
 - la cronologia dei codici QR che hai salvato o condiviso;
-- la lingua scelta nelle impostazioni.
+- la lingua scelta nelle impostazioni;
+- l'eventuale attivazione della versione Pro.
 Questi dati restano sul dispositivo e non vengono trasmessi. Puoi
 cancellare la cronologia dall'app (Cronologia > Svuota cronologia) oppure
 eliminare tutti i dati disinstallando l'app o cancellandone i dati dalle
@@ -49,15 +50,16 @@ nei file che crei. Lo sviluppatore non vi ha accesso. Per tutelare chi
 scansiona, l'app blocca i link accorciati e altri link potenzialmente
 ingannevoli.
 
-6. ACQUISTO DELLA VERSIONE PRO
-L'app offre 3 creazioni gratuite ogni 7 giorni e un acquisto unico
-facoltativo per sbloccare la versione Pro. Il pagamento è gestito
-interamente da Google Play: lo sviluppatore non riceve né vede i dati
-della tua carta o del tuo metodo di pagamento. L'app riceve da Google
-Play solo la conferma che l'acquisto è stato effettuato, per attivare
-la versione Pro sul dispositivo. Il conteggio delle creazioni gratuite
-è salvato solo sul telefono.
 
+6. ACQUISTO DELLA VERSIONE PRO
+L'app è gratuita. Le immagini create con la versione gratuita riportano
+sotto il QR la scritta "Creato con APP QR Generator di Cristian Gallo".
+Un acquisto unico facoltativo sblocca la versione Pro (nessuna scritta,
+logo, sfumature, stili premium, PDF e alta risoluzione). Il pagamento è
+gestito interamente da Google Play: lo sviluppatore non riceve né vede
+i dati della tua carta o del tuo metodo di pagamento. L'app riceve da
+Google Play solo la conferma che l'acquisto è stato effettuato, per
+attivare la versione Pro sul dispositivo.
 
 
 7. MINORI
@@ -102,7 +104,8 @@ So you can pick up your work again, the app stores on your phone:
 - the last QR code you were working on (link, name, label, colours,
   style and any image you chose for the centre of the QR);
 - the history of QR codes you saved or shared;
-- the language chosen in the settings.
+- the language chosen in the settings;
+- whether the Pro version has been activated.
 This data stays on the device and is never transmitted. You can clear the
 history in the app (History > Clear history) or delete all data by
 uninstalling the app or clearing its data in Android settings.
@@ -126,14 +129,16 @@ files you create. The developer has no access to them. To protect people
 who scan them, the app blocks shortened links and other potentially
 deceptive links.
 
-6. PRO VERSION PURCHASE
-The app offers 3 free creations every 7 days and an optional one-time
-purchase to unlock the Pro version. Payment is handled entirely by
-Google Play: the developer does not receive or see your card or
-payment details. The app only receives confirmation from Google Play
-that the purchase was made, to activate the Pro version on the device.
-The free creation count is stored only on the phone.
 
+6. PRO VERSION PURCHASE
+The app is free. Images created with the free version show the caption
+"Created with QR Generator app by Cristian Gallo" below the QR. An
+optional one-time purchase unlocks the Pro version (no caption, logo,
+gradients, premium styles, PDF and high resolution). Payment is handled
+entirely by Google Play: the developer does not receive or see your
+card or payment details. The app only receives confirmation from Google
+Play that the purchase was made, to activate the Pro version on the
+device.
 
 
 7. CHILDREN
