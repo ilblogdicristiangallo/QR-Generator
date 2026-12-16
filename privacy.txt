@@ -5,7 +5,7 @@ Ultimo aggiornamento: 16 dicembre 2026
 
 Sviluppatore: Cristian Gallo
 App: QR Generator (com.qrgenerator.qrcode)
-Contatto: [ilblogdicristiangallo@gmail.com]
+Contatto: ilblogdicristiangallo@gmail.com
 
 
 1. IN BREVE
@@ -49,19 +49,29 @@ nei file che crei. Lo sviluppatore non vi ha accesso. Per tutelare chi
 scansiona, l'app blocca i link accorciati e altri link potenzialmente
 ingannevoli.
 
+6. ACQUISTO DELLA VERSIONE PRO
+L'app offre 3 creazioni gratuite ogni 7 giorni e un acquisto unico
+facoltativo per sbloccare la versione Pro. Il pagamento è gestito
+interamente da Google Play: lo sviluppatore non riceve né vede i dati
+della tua carta o del tuo metodo di pagamento. L'app riceve da Google
+Play solo la conferma che l'acquisto è stato effettuato, per attivare
+la versione Pro sul dispositivo. Il conteggio delle creazioni gratuite
+è salvato solo sul telefono.
 
-6. MINORI
+
+
+7. MINORI
 L'app non è rivolta in modo specifico ai minori e non raccoglie dati di
 alcun utente, compresi i minori.
 
 
-7. MODIFICHE
+8. MODIFICHE
 Eventuali modifiche a questa informativa saranno pubblicate in questa
 pagina con la nuova data di aggiornamento.
 
 
-8. CONTATTI
-Per domande su questa informativa: [INSERISCI QUI LA TUA EMAIL]
+9. CONTATTI
+Per domande su questa informativa: ilblogdicristiangallo@gmail.com
 
 
 
@@ -73,7 +83,7 @@ Last updated: 16 December 2026
 
 Developer: Cristian Gallo
 App: QR Generator (com.qrgenerator.qrcode)
-Contact: [INSERT YOUR EMAIL HERE]
+Contact: ilblogdicristiangallo@gmail.com
 
 
 1. SUMMARY
@@ -116,16 +126,25 @@ files you create. The developer has no access to them. To protect people
 who scan them, the app blocks shortened links and other potentially
 deceptive links.
 
+6. PRO VERSION PURCHASE
+The app offers 3 free creations every 7 days and an optional one-time
+purchase to unlock the Pro version. Payment is handled entirely by
+Google Play: the developer does not receive or see your card or
+payment details. The app only receives confirmation from Google Play
+that the purchase was made, to activate the Pro version on the device.
+The free creation count is stored only on the phone.
 
-6. CHILDREN
+
+
+7. CHILDREN
 The app is not specifically directed at children and does not collect
 data from any user, including children.
 
 
-7. CHANGES
+8. CHANGES
 Any changes to this policy will be published on this page with the new
 update date.
 
 
-8. CONTACT
-For questions about this policy: [ilblogdicristiangallo@gmail.com]
+9. CONTACT
+For questions about this policy: ilblogdicristiangallo@gmail.com
